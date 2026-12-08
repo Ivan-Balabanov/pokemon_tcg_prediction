@@ -1,0 +1,50 @@
+[
+  {
+    "model": "ExtraTrees  decks (original)",
+    "accuracy": "0.5947+/-0.0390",
+    "roc_auc": "0.6273+/-0.0456",
+    "log_loss": "0.6908+/-0.0496"
+  },
+  {
+    "model": "LogReg  cards",
+    "accuracy": "0.5569+/-0.0479",
+    "roc_auc": "0.5616+/-0.0459",
+    "log_loss": "0.6993+/-0.0176"
+  },
+  {
+    "model": "LogReg  cards+first",
+    "accuracy": "0.5586+/-0.0362",
+    "roc_auc": "0.5703+/-0.0413",
+    "log_loss": "0.6979+/-0.0174"
+  },
+  {
+    "model": "LogReg  cards+first+opening",
+    "accuracy": "0.5593+/-0.0403",
+    "roc_auc": "0.5739+/-0.0413",
+    "log_loss": "0.6970+/-0.0170"
+  },
+  {
+    "model": "LogReg  +agents",
+    "accuracy": "0.5753+/-0.0347",
+    "roc_auc": "0.5988+/-0.0408",
+    "log_loss": "0.6904+/-0.0211"
+  },
+  {
+    "model": "HistGB  +agents",
+    "accuracy": "0.6181+/-0.0368",
+    "roc_auc": "0.6544+/-0.0399",
+    "log_loss": "0.6642+/-0.0283"
+  },
+  {
+    "model": "LogReg  +state@turn10_change_since_4",
+    "accuracy": "0.6730+/-0.0184",
+    "roc_auc": "0.7260+/-0.0194",
+    "log_loss": "0.6167+/-0.0175"
+  },
+  {
+    "model": "HistGB  +state@turn10_change_since_4",
+    "accuracy": "0.7050+/-0.0159",
+    "roc_auc": "0.7632+/-0.0186",
+    "log_loss": "0.5796+/-0.0176"
+  }
+]

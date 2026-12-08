@@ -1,0 +1,247 @@
+feature,coefficient_log_odds_per_unit
+agent_YumeNeko,1.1013755
+state_p0_to_move,0.46661294
+agent_Dipam Chakraborty,0.42748365
+agent_Cristobal Tudela,-0.42356306
+state_status_diff,0.40949273
+agent_Raihan Ramadistra,0.40134436
+state_prize_diff,-0.3743233
+agent_Ebi,-0.3372123
+agent_Hu Xingyu,-0.32917935
+agent_kleber@1703,0.32307974
+card_142_Genesect,0.32224426
+agent_choqui62,-0.31108737
+agent_Prime Directive,-0.30238494
+agent_Zedan Soorya,-0.3009701
+agent_Harshank Matkar,-0.26789248
+agent_tai,0.2568436
+agent_Yasuhiro Manai,-0.25304794
+agent_YKuma,-0.25006756
+agent_Leung-X,-0.24277207
+card_235_Budew,0.2332825
+agent_KyryloBakumenko,-0.21896303
+agent_AtopesMilo,-0.21512344
+agent_Shigeru Kondou,-0.21428198
+agent_pengxingxing,0.20847088
+card_31_Chi-Yu,0.20527299
+agent_やる気元気ミワハルキ 2nd ver.,0.20490792
+card_655_Celebi,-0.19299528
+card_708_Chikorita,-0.19299528
+card_1201_Briar,-0.19299528
+agent_No Free MIST Energy,-0.19299528
+agent_Mengfei Li,0.19289768
+card_1191_Kieran,0.1922655
+agent_Santiago Maniches,0.17770576
+agent_Tys TANA,0.17236187
+agent_fttcotttton,0.17222999
+agent_Vladimir Huang,-0.16565754
+card_343_Shaymin,-0.16309766
+agent_All Gradient no Descent,0.14162464
+agent_樱花冷月,0.13222334
+first_player_is_p0,0.12985869
+agent_RtoABC2,0.12634856
+agent_dajun666,0.12571515
+agent_a/u,0.121477365
+change_prize_diff_8_to_10,0.11775479
+agent_Adisak Sukul,0.11752333
+agent_バーベナヘレナでコンボ決めたい連合,-0.11600493
+card_1161_Handheld Fan,0.10522625
+card_1256_Team Rocket's Watchtower,0.10498217
+card_1127_Tera Orb,-0.10252877
+agent_YOUKE144,-0.10252877
+card_1087_Hand Trimmer,-0.10091717
+card_1354_Armarouge,-0.10091717
+card_1240_Rosa's Encouragement,-0.099083096
+card_346_Applin,-0.09649764
+agent_sha1ng,-0.09569165
+agent_Ondrej Kubicek,0.09554616
+agent_Chonghao Peng,0.09396921
+card_140_Fezandipiti ex,-0.09272546
+card_1190_Bianca’s Devotion,0.09213033
+card_1257_Team Rocket's Factory,0.09213033
+card_1267_Lumiose City,0.09213033
+agent_KawattaTaido,0.09213033
+agent_Mathieu W,-0.08777312
+agent_Timileyin Hamilton,0.08649543
+agent_ANMOL GARG,-0.08568165
+card_1213_Judge,0.08395981
+card_1120_Crushing Hammer,-0.079338714
+card_1081_Enhanced Hammer,-0.07877839
+opening_energy_diff,-0.07788026
+agent_OceanMix,-0.077237844
+card_1129_Sacred Ash,-0.07608123
+card_920_Tapu Bulu,0.07351976
+agent_Majiro_ns,0.07287855
+card_1246_Jamming Tower,-0.07028525
+card_1210_Brock’s Scouting,-0.06988505
+agent_Kentaro Totsuka,-0.068629414
+agent_Dark Energy Hydra,-0.06659638
+card_1116_Energy Switch,-0.06433176
+change_status_diff_8_to_10,0.061511673
+card_791_Moltres,0.06100088
+card_709_Bayleef,-0.059737813
+card_710_Meganium,-0.059737813
+card_1413_Special Red Card,0.05928581
+card_675_Lunatone,-0.055979613
+card_56_Flutter Mane,0.055805434
+card_1340_Patrat,0.055805434
+agent_yu_kuo14,-0.054675892
+agent_Octavi Grau,-0.052937374
+agent_Akmal Xodarev (Busya PRIME),-0.051826976
+card_650_Bulbasaur,-0.051264387
+card_651_Ivysaur,-0.051264387
+card_652_Mega Venusaur ex,-0.051264387
+card_1229_Wally's Compassion,-0.04973362
+card_12_Legacy Energy,0.04885351
+card_44_Bloodmoon Ursaluna ex,0.04885351
+agent_Hawksartelier,-0.046899926
+change_mons_diff_8_to_10,-0.046441197
+change_bench_diff_8_to_10,-0.046441197
+card_1186_Eri,0.046065167
+card_1197_Xerosic’s Machinations,-0.045665715
+agent_Leon Liu,0.0453735
+state_mons_diff,0.045217425
+state_bench_diff,0.045217425
+card_1080_Unfair Stamp,-0.044991724
+card_1122_Pokégear 3.0,0.0448817
+card_1430_Prism Tower,0.04421409
+card_673_Makuhita,-0.043592155
+card_674_Hariyama,-0.043592155
+card_1407_Pikipek,0.043587036
+card_1409_Toucannon,0.043587036
+card_306_Dudunsparce ex,0.043165043
+card_112_Munkidori,0.035114314
+card_676_Solrock,-0.03456696
+card_1133_Team Rocket's Venture Bomb,-0.03279209
+card_149_Applin,0.032787364
+card_1086_Buddy-Buddy Poffin,0.03273183
+card_272_Lillie’s Clefairy ex,0.03267811
+card_1097_Night Stretcher,-0.03177154
+card_344_Dwebble,0.03071011
+card_345_Crustle,0.03071011
+card_1211_Black Belt’s Training,-0.0306599
+card_224_Annihilape,0.030015748
+card_377_Zeraora,0.030015748
+card_1088_Prime Catcher,0.030015748
+card_1163_Powerglass,0.030015748
+card_1194_Colress’s Tenacity,0.030015748
+card_96_Teal Mask Ogerpon ex,-0.029868906
+card_1184_Lana’s Aid,0.029372612
+card_677_Riolu,-0.029061437
+card_1094_Bug Catching Set,-0.028805127
+card_756_Mega Kangaskhan ex,0.028660504
+card_1142_Fighting Gong,-0.027989807
+card_1264_Battle Cage,-0.026139067
+card_13_Enriching Energy,-0.026075035
+card_81_Drilbur,-0.024774883
+card_1128_Brilliant Blender,-0.024774883
+agent_Stephen Schott,0.024628608
+card_20_Rock Fighting Energy,0.024565851
+card_117_Cornerstone Mask Ogerpon ex,0.024565851
+card_333_Riolu,0.024565851
+state_energy_diff,0.024455873
+card_1348_Poltchageist,0.024426755
+card_5_Basic {P} Energy,0.02442272
+card_1219_Team Rocket's Petrel,0.024360364
+card_1079_Rare Candy,0.024067871
+card_121_Dragapult ex,0.023849798
+card_1071_Meowth ex,-0.023572102
+card_1147_Jumbo Ice Cream,0.02336452
+card_14_Spiky Energy,0.023032583
+card_18_Grow Grass Energy,0.023032583
+card_65_Dunsparce,0.022090957
+card_678_Mega Lucario ex,-0.021796077
+card_1141_Premium Power Pro,-0.021796077
+card_1261_Forest of Vitality,-0.02152712
+agent_sue124,0.020627853
+card_11_Mist Energy,0.01993571
+state_discard_diff,-0.019901197
+card_1260_Risky Ruins,0.019198125
+card_1182_Boss’s Orders,-0.017775234
+card_119_Dreepy,0.017557157
+card_120_Drakloak,0.017557157
+agent_Darren Sheehan,0.017300127
+card_1198_Crispin,0.016847068
+card_1227_Lillie's Determination,0.016756622
+card_1375_Banette,0.016284503
+card_1174_Air Balloon,0.016078725
+card_9_Boomerang Energy,0.015007874
+card_115_Conkeldurr,0.015007874
+card_144_Kyurem,0.015007874
+card_183_Smoochum,0.015007874
+card_184_Latias ex,0.015007874
+card_19_Telepath Psychic Energy,0.014877399
+card_1123_Switch,0.014846736
+agent_Kelly Danni Mao,0.013030706
+card_1374_Shuppet,0.012213377
+card_1380_Dhelmise,0.012213377
+card_917_Chikorita,-0.011489008
+state_hand_diff,0.010779146
+card_743_Alakazam,0.010672441
+card_1349_Sinistcha,0.0104754185
+agent_Bill Vlasak,-0.010062316
+card_163_Slowking,0.01000525
+card_1146_Wondrous Patch,0.01000525
+card_1188_Ciphermaniac’s Codebreaking,0.01000525
+card_92_Applin,-0.009717559
+card_1428_Gwynn,0.00872552
+card_150_Hydrapple ex,-0.00847343
+card_320_Ceruledge ex,-0.008258294
+card_1192_Carmine,-0.008258294
+card_66_Dudunsparce,0.008169605
+agent_Xinyu Li,-0.007975913
+card_1_Basic {G} Energy,-0.0075670844
+card_162_Slowpoke,0.007503937
+card_1248_Academy at Night,0.007503937
+change_energy_diff_8_to_10,0.0073952638
+card_6_Basic {F} Energy,-0.0073005287
+card_7_Basic {D} Energy,0.007095905
+agent_Rikito Kanda,-0.006952508
+card_1225_Hilda,-0.0068920846
+card_1247_Neutralization Zone,0.006715176
+state_deck_diff,-0.0062456517
+card_319_Charcadet,-0.0061937207
+card_1185_Explorer’s Guidance,-0.0061937207
+change_hand_diff_8_to_10,-0.0060572634
+card_1126_Precious Trolley,0.0053110854
+card_1139_Energy Recycler,0.0053110854
+card_1140_Iron Defender,0.0053110854
+card_1252_Gravity Mountain,0.0053110854
+card_1331_Metagross,0.0053110854
+card_1422_Philippe,0.0053110854
+card_1159_Hero’s Cape,0.0049459506
+card_741_Abra,-0.004840035
+card_742_Kadabra,-0.004840035
+agent_Charles Backman On LinkedIn,-0.004767923
+card_1121_Ultra Ball,-0.0042726183
+card_411_Combusken,-0.0039621745
+agent_Raja Biswas,0.0038636075
+change_discard_diff_8_to_10,0.003516773
+card_1152_Poké Pad,-0.0034916906
+card_305_Dunsparce,-0.0034426993
+agent_agent_pokemon,0.0032213815
+card_214_Togekiss,-0.0030858018
+card_959_Togepi,-0.0030858018
+card_547_Genesect ex,0.0026555427
+card_1406_Mega Excadrill ex,0.0026555427
+card_100_Goldeen,0.0021274595
+card_240_Seaking,0.0021274595
+card_1175_Brave Bangle,0.0021274595
+card_326_Blaziken ex,-0.0019810873
+card_410_Torchic,-0.0019810873
+card_1231_Dawn,-0.001891983
+card_1387_Drilbur,0.0017703618
+card_1266_Nighttime Mine,-0.0017601456
+card_85_Beldum,0.0013277713
+card_86_Metang,0.0013277713
+change_deck_diff_8_to_10,0.0013200687
+card_89_Grookey,0.0010637298
+card_90_Thwackey,0.0010637298
+card_1245_Festival Grounds,0.0010637298
+card_93_Dipplin,-0.0010545471
+card_2_Basic {R} Energy,0.00083437894
+state_active_hp_diff,0.00033926056
+card_8_Basic {M} Energy,0.00033194284
+change_hp_total_diff_8_to_10,-0.00022332683
+state_hp_total_diff,0.00019410941
+change_active_hp_diff_8_to_10,0.00013437076

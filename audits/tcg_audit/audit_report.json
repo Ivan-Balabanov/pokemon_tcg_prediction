@@ -1,0 +1,183 @@
+{
+  "files_scanned": 3390,
+  "usable_files": 3390,
+  "unique_card_ids": 163,
+  "ambiguous_card_ids": {},
+  "deck_size_distribution": {
+    "60": 6780
+  },
+  "missing_card_names": 0,
+  "player_index_mismatches": 0,
+  "examples": [
+    {
+      "file": "124832177.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832180.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832185.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832198.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832209.json",
+      "rewards": [
+        1,
+        -1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832230.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832761.json",
+      "rewards": [
+        1,
+        -1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832768.json",
+      "rewards": [
+        -1,
+        1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832780.json",
+      "rewards": [
+        1,
+        -1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    },
+    {
+      "file": "124832784.json",
+      "rewards": [
+        1,
+        -1
+      ],
+      "players": [
+        {
+          "playerIndex": 0,
+          "win": 0
+        },
+        {
+          "playerIndex": 1,
+          "win": 0
+        }
+      ]
+    }
+  ]
+}

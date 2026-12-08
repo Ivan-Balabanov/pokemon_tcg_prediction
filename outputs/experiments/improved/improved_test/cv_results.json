@@ -1,0 +1,38 @@
+[
+  {
+    "model": "ExtraTrees  decks (original)",
+    "accuracy": "0.5953+/-0.0435",
+    "roc_auc": "0.6387+/-0.0456",
+    "log_loss": "0.6857+/-0.0359"
+  },
+  {
+    "model": "LogReg  cards",
+    "accuracy": "0.5584+/-0.0376",
+    "roc_auc": "0.5732+/-0.0375",
+    "log_loss": "0.6945+/-0.0133"
+  },
+  {
+    "model": "LogReg  cards+first",
+    "accuracy": "0.5613+/-0.0333",
+    "roc_auc": "0.5862+/-0.0354",
+    "log_loss": "0.6937+/-0.0121"
+  },
+  {
+    "model": "LogReg  cards+first+opening",
+    "accuracy": "0.5583+/-0.0330",
+    "roc_auc": "0.5876+/-0.0326",
+    "log_loss": "0.6931+/-0.0113"
+  },
+  {
+    "model": "LogReg  +agents",
+    "accuracy": "0.5652+/-0.0250",
+    "roc_auc": "0.5960+/-0.0302",
+    "log_loss": "0.6932+/-0.0143"
+  },
+  {
+    "model": "HistGB  +agents",
+    "accuracy": "0.6104+/-0.0309",
+    "roc_auc": "0.6499+/-0.0382",
+    "log_loss": "0.6706+/-0.0344"
+  }
+]
